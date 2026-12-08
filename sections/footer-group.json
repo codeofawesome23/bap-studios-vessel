@@ -323,6 +323,14 @@
               "static": true,
               "settings": {},
               "blocks": {
+                "social_link_E6b6zJ": {
+                  "type": "_social-link",
+                  "name": "t:names.social_link",
+                  "settings": {
+                    "link": "https://www.twitch.tv/bapkat"
+                  },
+                  "blocks": {}
+                },
                 "social_link_gB9Jj7": {
                   "type": "_social-link",
                   "name": "Facebook",
@@ -357,6 +365,7 @@
                 }
               },
               "block_order": [
+                "social_link_E6b6zJ",
                 "social_link_gB9Jj7",
                 "social_link_MkYhVa",
                 "social_link_DFWGmQ",
